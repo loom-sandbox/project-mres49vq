@@ -1,0 +1,1 @@
+const {sum}=require('./sum.js');console.log(sum(+process.argv[2],+process.argv[3]));
